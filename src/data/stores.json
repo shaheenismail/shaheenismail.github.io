@@ -1,0 +1,42 @@
+{
+  "tickets2me": {
+    "ios": "https://apps.apple.com/us/app/tickets2me/id6748682208",
+    "android": "https://play.google.com/store/apps/details?id=com.mite.tickets2me",
+    "web": "https://tickets2me.com/en"
+  },
+  "malaz-broker-app": {
+    "ios": "https://apps.apple.com/in/app/malaz-broker-app/id6769018181",
+    "android": "https://play.google.com/store/apps/details?id=com.tivoox.malaz_360_brokerapp"
+  },
+  "salon-pro-suite": {
+    "ios": "https://apps.apple.com/rs/app/salon-pro-suite/id6502859075",
+    "android": "https://play.google.com/store/apps/details?id=com.mite.saloonprosuite"
+  },
+  "mite-signage": {
+    "ios": "https://apps.apple.com/rs/app/mite-signage-studio/id6747061603",
+    "android": "https://play.google.com/store/apps/details?id=com.mite.signage"
+  },
+  "malaz-broker-company": {
+    "ios": "https://apps.apple.com/in/app/malaz-broker-company/id6813768432",
+    "android": "https://play.google.com/store/apps/details?id=com.malaz360.broker_company"
+  },
+  "malaz-property-company": {
+    "ios": "https://apps.apple.com/in/app/malaz-property-company/id6813849845",
+    "android": "https://play.google.com/store/apps/details?id=com.tivoox.property_company_owner_app"
+  },
+  "agent-hub": {
+    "ios": "https://apps.apple.com/in/app/agent-hub-app/id6823608044",
+    "android": "https://play.google.com/store/apps/details?id=com.tivoox.agent_hub_app"
+  },
+  "broker-manager": {
+    "ios": "https://apps.apple.com/in/app/malaz-broker-manager/id6843250600",
+    "android": "https://play.google.com/store/apps/details?id=com.tivoox.broker_manager_app"
+  },
+  "malaz-hrms": {
+    "ios": "https://apps.apple.com/in/app/malaz-hrms-app/id6843945151",
+    "android": "https://play.google.com/store/apps/details?id=com.tivoox.gps_security_tester"
+  },
+  "alallam-maid": {
+    "android": "https://play.google.com/store/apps/details?id=com.tivoox.alallam_maid"
+  }
+}

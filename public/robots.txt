@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shaheenismail.github.io/sitemap.xml
